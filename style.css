@@ -1,0 +1,160 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+.container{
+    margin:0 auto;
+    width: 1500px;
+}
+.nav-poragraph{
+    display: flex;
+    justify-content: space-between;
+}
+header{
+    margin-top: 30px;
+}
+.nav-ul{
+    display: flex;
+list-style-type: none;
+font-size: 20px;
+align-items: center;
+gap: 22px;
+}
+.nav-logos{
+    display: flex;
+    gap: 20px;
+}
+main{
+    display: flex;
+justify-content: space-between;
+width: 100%;
+height: 620px;
+border: solid #00000077 0.5px;
+}
+.main-poragraph{
+    display: grid;
+    grid-template-columns: auto;
+    align-items: center;
+    width: 620px;
+    justify-items: center;
+    font-size: 20px;
+}
+.main-h1{
+font-family: serif;
+font-weight: 300;
+font-size: 65px;
+}
+.main-h3{
+    font-weight: 500;
+    font-size: 18px;
+}
+/* header end  */
+.section-headline{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 80px;
+    gap: 12px;
+
+}
+.headline-h1{
+    font-weight: 400;
+    font-size: 35px;
+    font-family: sans-serif;
+}
+.headline-p{
+    font-weight: 400;
+    font-size: 18px;
+}
+.section-poragraph{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 45px;
+}
+/* section end   */
+.article-poragraph{
+    display: flex;
+    justify-content: space-evenly;
+}
+.article-title{
+display: flex;
+justify-content: center;
+flex-direction: column;
+align-items: center;
+text-align: center; 
+gap: 15px;
+}
+article{
+    margin-top: 150px;
+}
+/* :end  */
+.legs-poragraph{
+    margin-top: 150px;
+}
+.legs-title{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+::placeholder{
+padding: 0px 50px;
+}
+.legs-input{
+    width: 720px;
+    height: 62px;
+}
+.legs-btn{
+    width: 171px;
+font-size: 20px;
+    height: 62px;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    position: relative;
+    left: -10px;
+top: 2px;
+}
+.div-input{
+height: 90px;
+}
+/* end  */
+.footer-links{
+    list-style-type: none;
+    color: #000;
+     display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+footer{
+    
+    width: 100%;
+    height: 500px;
+    color: #fff;
+}
+.footer-poragraph{
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    height: 500px;
+padding-top: 120px;
+}
+.footer-logos{
+margin-top: -80px;
+}
+.footer-title{
+justify-content: start;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.footer-link1{
+    font-weight: 700;
+    font-size: 20px;
+}
+.footer-link{
+    font-weight: 400;
+    font-size: 14px;
+}
